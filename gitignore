@@ -1,0 +1,10 @@
+node_modules
+dist
+build
+local_server
+local.zip
+.trae
+.figma
+*.claude
+claude.*
+claude
